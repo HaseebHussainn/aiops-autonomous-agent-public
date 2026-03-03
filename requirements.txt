@@ -1,0 +1,7 @@
+# core dependencies (all standard library, none required by default)
+
+# optional packages for LLM reporting
+openai>=0.27.0   # install if you enable OpenAI reporter
+azure-ai-openai>=1.0.0  # optional Azure OpenAI client
+
+
